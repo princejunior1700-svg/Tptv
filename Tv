@@ -1,0 +1,7 @@
+écho "# Tptv" >> README.md
+git init
+git ajouter README.md
+git commit -m "premier commit"
+branche git -M principal
+git remote ajouter l'origine https://github.com/princejunior1700-svg/Tptv.git
+git push -u origine principale
